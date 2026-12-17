@@ -10,3 +10,5 @@ One entry per decision: what, who, when, why. Newest at the top.
 - Decision: the opening offer is 15%, not 20%. Final.
 - Decided by: Daniel Reyes, Operations Director
 - Why: the agency needed one number before the printer deadline on Friday of week 4.
+
+Related policy: [Returns policy](https://github.com/fernhill-nikolai/fernhill-handbook/blob/main/policies/returns-policy.md)
